@@ -9,12 +9,12 @@ let rules = false;
 while (centinel) {
     names = prompt('Please write your name:')
     if (names.length >=3) centinel= false
-    else alert('Nombre debe ser de tres caracteres o mas')  
+    else alert('Name must be three characters or more')  
 }
 centinel = true
 while (centinel) {
     try {
-        age = prompt('Please write yor age:')
+        age = prompt('Please write your age:')
         if (age >0){
             centinel = false
         }
@@ -35,19 +35,19 @@ while (centinel) {
             centinel= false
         } 
         else {
-            alert('Datos invalidos')
+            alert('Invalid data')
         } 
 } 
 centinel = true
 let boolean = false
 while (centinel) {
-    rules = prompt('Aceptación de reglas del laboratorio (yes / no)').toLowerCase();
+    rules = prompt('Laboratory rules acceptance (yes / no)').toLowerCase();
     if (rules == 'yes' || rules == 'no'){
         if (rules == 'yes') boolean =true
         if (rules == 'no') boolean = false
         centinel = false
     }
-    else alert('Dato invalido')
+    else alert('Invalid data')
 }
 while (true) {
     try {
@@ -62,42 +62,42 @@ while (true) {
     }
 }
 
-alert('El sistema esta procesando el check-in.')
+alert('The system is processing the check-in.')
 
-let datos = {
-    nombre: names,
-    edad: age,
-    rol: role,
-    hora: clock
+let data = {
+    name: names,
+    age: age,
+    role: role,
+    time: clock
 };
-console.log(datos);
+console.log(data);
 
-let puntaje = 0
+let score = 0
 
-if (clock < 2) puntaje += 1;
-if (role == 'visitor') puntaje += 1;
-if (age >= 18 || age <= 20) puntaje += 1;
-if (role == 'coder') puntaje -= 1;
-if ( clock >= 4) puntaje -= 1;
+if (clock < 2) score += 1;
+if (role == 'visitor') score += 1;
+if (age >= 18 || age <= 20) score += 1;
+if (role == 'coder') score -= 1;
+if (clock >= 4) score -= 1;
 
-puntaje = Math.max(0, puntaje)
-console.log(puntaje)
+score = Math.max(0, score)
+console.log(score)
 
 if (age <18){
-    alert("El usuario no es mayor de edad")
+    alert("The user is not of legal age")
 }
 
 if (rules === false){
-    alert('El usuario no aceptó las reglas')
+    alert('The user did not accept the rules')
 }
 
-const riesgo = 2;
-if (puntaje >= riesgo) decisión = 'review'
-else decisión = 'allow'
+const risk = 2;
+if (score >= risk) decision = 'review'
+else decision = 'allow'
 
-console.log(`Puntaje de riesgo ${puntaje}`);
+console.log(`Risk score ${score}`);
 
-console.log(`Generando decisión ${decisión}`);
+console.log(`Generating decision ${decision}`);
 
 
 
