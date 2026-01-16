@@ -1,14 +1,14 @@
 alert('Welcome user')
 let centinel = true
-let name = "";    
+let names = "";    
 let age = 0;      
 let role = "";    
 let clock = 0;     
 let rules = false;
 
 while (centinel) {
-    name = prompt('Please write your name:')
-    if (name.length >=3) centinel= false
+    names = prompt('Please write your name:')
+    if (names.length >=3) centinel= false
     else alert('Nombre debe ser de tres caracteres o mas')  
 }
 centinel = true
@@ -65,7 +65,7 @@ while (true) {
 alert('El sistema esta procesando el check-in.')
 
 let datos = {
-    nombre: name,
+    nombre: names,
     edad: age,
     rol: role,
     hora: clock
